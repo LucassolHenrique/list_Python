@@ -64,7 +64,7 @@ def excluir_morador_gui():
     senha = simpledialog.askstring("Área do Síndico", "Digite a senha do síndico para confirmar a exclusão:", show="*")
     if senha != SENHA_SINDICO:
         messagebox.showerror("Erro", "Senha incorreta!")
-        return
+        return 
     
     moradores.pop(idx)
     apartamentos.pop(idx)
