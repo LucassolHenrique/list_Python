@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contato | ATRmundial</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
@@ -18,46 +19,71 @@
         </nav>
     </header>
 
-    <div class="breadcrumb">
-        <a href="index.html">Início</a> <span class="divisor">/</span> <span class="atual">Contato</span>
-    </div>
+    <div class="espacador-menu"></div>
 
-    <section class="hero hero-interna bg-contato">
-        <div class="hero-content">
-            <h1>Estamos à Disposição</h1>
-            <p>Traga sua peça para uma avaliação com nossos especialistas.</p>
-        </div>
-    </section>
-
-    <section class="section-dark" style="text-align: center;">
-        <h2 style="font-size: 2.5rem; color: var(--gold); margin-bottom: 20px; font-family: 'Playfair Display', serif;">Fale Conosco</h2>
-        <p style="color: var(--text-muted); font-size: 1.2rem; margin-bottom: 50px;">Atendimento personalizado para você e para o seu relógio.</p>
-        
-        <div style="margin-bottom: 40px;">
-            <p style="font-size: 1.2rem; margin-bottom: 10px;"><strong>📍 Endereço:</strong> Centro Histórico, Porto Alegre - RS</p>
-            <p style="font-size: 1.2rem; margin-bottom: 10px;"><strong>⏱️ Horário:</strong> Seg a Sex das 09h às 18h | Sáb das 09h às 12h</p>
-            <p style="font-size: 1.2rem; margin-bottom: 30px;"><strong>📱 WhatsApp:</strong> (51) 99999-9999</p>
-            
-            <a href="https://wa.me/5551999999999?text=Olá,%20gostaria%20de%20um%20orçamento" target="_blank" class="btn-gold" style="font-size: 14px; padding: 20px 50px;">
-                Iniciar Conversa no WhatsApp
-            </a>
-        </div>
-    </section>
-
-    <section class="section-light">
+    <section class="section-dark">
         <div class="title-center">
-            <p>Nossa Localização</p>
-            <h2>Como Chegar</h2>
+            <p>Estamos à disposição</p>
+            <h2>Fale com a Nossa Oficina</h2>
         </div>
-        
-        <div class="mapa-gigante">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.0487438314124!2d-51.2307!3d-30.0330!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDAxJzU4LjgiUyA1McKwMTMnNTAuNSJX!5e0!3m2!1spt-BR!2sbr!4v1600000000000!5m2!1spt-BR!2sbr" loading="lazy"></iframe>
+
+        <div class="split-section">
+            
+            <div class="split-text">
+                <div style="margin-bottom: 40px; border-bottom: 1px solid #222; padding-bottom: 30px;">
+                    <p style="font-size: 1.1rem; margin-bottom: 5px;"><strong>📍 Endereço:</strong> Centro Histórico, Porto Alegre - RS</p>
+                    <p style="font-size: 1.1rem; margin-bottom: 5px;"><strong>⏱️ Horário:</strong> Seg a Sex das 09h às 18h | Sáb das 09h às 12h</p>
+                    <p style="font-size: 1.1rem; margin-bottom: 5px;"><strong>📱 Fone:</strong> (51) 3222-0000</p>
+                    
+                    <div class="social-group">
+                        <a href="https://wa.me/5551999999999?text=Olá,%20gostaria%20de%20um%20orçamento" target="_blank" class="btn-whatsapp-solid">
+                            <i class="fab fa-whatsapp" style="font-size: 1.2rem;"></i> Chamar no WhatsApp
+                        </a>
+                        <a href="https://instagram.com/atrmundial" target="_blank" class="btn-social" title="Siga nosso Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://facebook.com/atrmundial" target="_blank" class="btn-social" title="Acesse nosso Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <h3 style="font-size: 1.5rem; margin-bottom: 20px;">Envie um E-mail</h3>
+                
+                <form action="https://formsubmit.co/SEU_EMAIL_AQUI@GMAIL.COM" method="POST" class="contato-form">
+                    <input type="hidden" name="_subject" value="Nova Mensagem do Site - ATRmundial!">
+                    <input type="hidden" name="_captcha" value="false">
+                    
+                    <div class="form-group">
+                        <label>Seu Nome</label>
+                        <input type="text" name="nome" placeholder="Digite seu nome completo" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Telefone / WhatsApp</label>
+                        <input type="tel" name="telefone" placeholder="(  ) _____-____" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Sua Dúvida ou Defeito do Relógio</label>
+                        <textarea name="mensagem" rows="4" placeholder="Como podemos ajudar?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-gold">Enviar Mensagem</button>
+                </form>
+            </div>
+
+            <div class="split-img">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13815.155792476906!2d-51.23725441584283!3d-30.03576356762335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x951979067b8417d7%3A0xbdc6a1e36d1b73!2sCentro%20Hist%C3%B3rico%2C%20Porto%20Alegre%20-%20RS!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+
         </div>
     </section>
 
     <footer class="footer-main">
-        <h3>ATRmundial</h3>
-        <div class="footer-bottom"><p>© 2026 ATRmundial. Todos os direitos reservados.</p></div>
+        <div class="footer-bottom">
+            <p>© 2026 ATRmundial. Todos os direitos reservados.</p>
+        </div>
     </footer>
 
 </body>

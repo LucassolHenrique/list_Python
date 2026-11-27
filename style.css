@@ -1,7 +1,6 @@
 /* =========================================
-   STYLE.CSS - PADRÃO "WATCH TIME" (ATUALIZADO)
+   STYLE.CSS - PREMIUM WATCH TIME (ATUALIZADO)
    ========================================= */
-
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -17,10 +16,8 @@
 }
 
 body {
-    font-family: 'Montserrat', sans-serif;
-    background-color: var(--bg-dark);
-    color: var(--text-main);
-    line-height: 1.8;
+    font-family: 'Montserrat', sans-serif; background-color: var(--bg-dark);
+    color: var(--text-main); line-height: 1.8;
 }
 
 h1, h2, h3, .logo, .citacao { font-family: 'Playfair Display', serif; font-weight: 400; }
@@ -39,12 +36,8 @@ h1, h2, h3, .logo, .citacao { font-family: 'Playfair Display', serif; font-weigh
 }
 .nav-links a:hover, .nav-links a.ativo { color: var(--gold); }
 
-/* ================= BREADCRUMB ================= */
-.breadcrumb { padding: 100px 5% 20px; background-color: var(--bg-dark); font-size: 11px; text-transform: uppercase; letter-spacing: 1px; border-bottom: 1px solid var(--border-color); }
-.breadcrumb a { color: var(--text-muted); text-decoration: none; transition: 0.3s; }
-.breadcrumb a:hover { color: var(--gold); }
-.breadcrumb span.divisor { color: var(--gold); margin: 0 10px; }
-.breadcrumb span.atual { color: var(--text-main); }
+/* Espaçador para compensar o menu fixo (já que tiramos o breadcrumb) */
+.espacador-menu { height: 90px; background-color: var(--bg-dark); }
 
 /* ================= HEROS (Banners) ================= */
 .hero { display: flex; align-items: center; justify-content: center; text-align: center; background-position: center; background-size: cover; position: relative; }
@@ -54,7 +47,6 @@ h1, h2, h3, .logo, .citacao { font-family: 'Playfair Display', serif; font-weigh
 .hero h1 { font-size: 4rem; color: var(--gold); margin-bottom: 20px; }
 .hero p { font-size: 1.2rem; max-width: 650px; margin: 0 auto 40px; color: var(--text-main); }
 
-/* FOTOS DE FUNDO POR PÁGINA */
 .bg-home { background-image: url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?q=80&w=2000'); height: 100vh; }
 .bg-sobre { background-image: url('https://images.unsplash.com/photo-1508057198894-247b23fe5288?q=80&w=2000'); }
 .bg-servicos { background-image: url('https://images.unsplash.com/photo-1587836374828-cb4387df3eb7?q=80&w=2000'); }
@@ -67,6 +59,7 @@ h1, h2, h3, .logo, .citacao { font-family: 'Playfair Display', serif; font-weigh
     letter-spacing: 2px; transition: 0.4s; background: transparent; cursor: pointer;
 }
 .btn-gold:hover { background-color: var(--gold); color: var(--bg-dark); }
+button.btn-gold { width: 100%; margin-top: 10px; }
 
 /* ================= SEÇÕES E IMAGENS ================= */
 section { padding: 80px 5%; }
@@ -77,33 +70,94 @@ section { padding: 80px 5%; }
 .title-center h2 { font-size: 2.5rem; color: var(--gold); margin-bottom: 15px; }
 .title-center p { color: var(--text-muted); font-size: 1rem; text-transform: uppercase; letter-spacing: 2px;}
 
-/* Imagens Lado a Lado com Texto (Nova Estrutura) */
-.split-section { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; max-width: 1200px; margin: 0 auto; padding: 40px 0; border-bottom: 1px solid var(--border-color); }
-.split-section:last-child { border-bottom: none; }
+/* Imagens Lado a Lado com Texto */
+.split-section { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; max-width: 1200px; margin: 0 auto; padding: 40px 0; }
 .split-text h3 { font-size: 2rem; color: var(--gold); margin-bottom: 20px; }
 .split-text p { color: var(--text-muted); font-size: 1.1rem; margin-bottom: 20px; }
-.split-img img { width: 100%; border-radius: 4px; border: 1px solid var(--border-color); box-shadow: 0 10px 30px rgba(0,0,0,0.5); transition: 0.4s; }
-.split-img img:hover { border-color: var(--gold); transform: scale(1.02); }
+.split-img img, .split-img iframe { width: 100%; height: 100%; min-height: 400px; border-radius: 4px; border: 1px solid var(--border-color); object-fit: cover; }
 
-/* Inverter ordem em telas grandes */
 .reverse .split-text { order: 2; }
 .reverse .split-img { order: 1; }
 
-/* ================= FOOTER ================= */
-.footer-main { background-color: var(--bg-dark); padding: 80px 5% 30px; border-top: 1px solid var(--border-color); text-align: center; }
-.footer-main h3 { color: var(--gold); font-size: 1.5rem; margin-bottom: 20px; }
-.footer-main p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 10px; }
-.footer-bottom { border-top: 1px solid var(--border-color); padding-top: 30px; margin-top: 40px; color: #555; font-size: 0.85rem; }
+/* Grid de Serviços */
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; max-width: 1200px; margin: 0 auto; }
+.card { background-color: var(--bg-dark); padding: 50px 30px; text-align: center; border: 1px solid var(--border-color); transition: 0.4s ease; }
+.card:hover { transform: translateY(-10px); border-color: var(--gold); }
+.card h3 { font-size: 1.6rem; color: var(--text-main); margin-bottom: 15px; }
+.card span.subtitle { display: block; color: var(--gold); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 20px; }
+.card p { color: var(--text-muted); font-size: 0.95rem; }
 
-/* MAPA (Cores Originais Restauradas e Maior) */
-.mapa-gigante iframe { width: 100%; max-width: 1200px; height: 450px; border: 2px solid var(--gold); border-radius: 4px; margin: 0 auto; display: block;}
+/* ================= FORMULÁRIO DE CONTATO ================= */
+.contato-form { display: flex; flex-direction: column; gap: 20px; }
+.form-group { text-align: left; }
+.form-group label { display: block; font-size: 0.85rem; color: var(--gold); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+.form-group input, .form-group textarea {
+    width: 100%; padding: 15px; background-color: var(--bg-light);
+    border: 1px solid var(--border-color); color: var(--text-main);
+    font-family: 'Montserrat', sans-serif; transition: 0.3s;
+}
+.form-group input:focus, .form-group textarea:focus { border-color: var(--gold); outline: none; }
+
+/* ================= FOOTER SEM MAPA ================= */
+.footer-main { background-color: var(--bg-dark); padding: 60px 5% 30px; border-top: 1px solid var(--border-color); }
+.footer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; max-width: 800px; margin: 0 auto 40px; text-align: center; }
+.footer-col h4 { font-size: 1.2rem; color: var(--gold); margin-bottom: 25px; text-transform: uppercase; letter-spacing: 1px;}
+.footer-col p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 10px; }
+.footer-bottom { text-align: center; border-top: 1px solid var(--border-color); padding-top: 30px; color: #555; font-size: 0.85rem; }
 
 /* ================= RESPONSIVO ================= */
 @media (max-width: 768px) {
     .header-main { flex-direction: column; padding: 20px; gap: 20px; }
     .nav-links a { margin: 0 10px; }
     .hero h1 { font-size: 2.8rem; }
-    .split-section { grid-template-columns: 1fr; gap: 30px; }
+    .split-section, .footer-grid { grid-template-columns: 1fr; gap: 30px; text-align: center; }
     .reverse .split-text { order: 1; }
     .reverse .split-img { order: 2; }
+}
+/* ================= REDES SOCIAIS E WHATSAPP ================= */
+.social-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Botão Verde Oficial do WhatsApp */
+.btn-whatsapp-solid {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #25D366;
+    color: #ffffff;
+    padding: 12px 25px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+    transition: 0.3s;
+    border: none;
+}
+.btn-whatsapp-solid:hover { background-color: #1ebd57; color: #ffffff; }
+
+/* Ícones do Instagram e Facebook */
+.btn-social {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: var(--bg-light);
+    color: var(--gold);
+    border: 1px solid var(--border-color);
+    font-size: 1.2rem;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.btn-social:hover {
+    background-color: var(--gold);
+    color: var(--bg-dark);
+    transform: translateY(-3px);
 }
